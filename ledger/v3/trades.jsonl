@@ -34,3 +34,4 @@
 {"sym":"BTCUSDT","mode":2,"side":"LONG","openT":1797000300000,"closeT":1797084900000,"avg":45935.99,"exit":48014.28,"maxQty":0.021769423060219232,"tr":1,"pnl":27.41111356041315,"notional":1000,"recordedAt":1797101914472}
 {"sym":"BTCUSDT","mode":2,"side":"LONG","openT":1797084900000,"closeT":1797308100000,"avg":47068.023004203955,"exit":44779.91,"maxQty":0.19971095873647432,"tr":5,"pnl":-460.5564657877249,"notional":9400,"recordedAt":1797322200477}
 {"sym":"BTCUSDT","mode":2,"side":"LONG","openT":1797308100000,"closeT":1797643800000,"avg":43887.85521095275,"exit":46802.92,"maxQty":0.14582621933192128,"tr":5,"pnl":397.5493456768374,"notional":6400,"recordedAt":1797646568732}
+{"sym":"BTCUSDT","mode":2,"side":"SHORT","openT":1797643800000,"closeT":1797822000000,"avg":47170.751480964,"exit":45644.5,"maxQty":0.059358816895888435,"tr":3,"pnl":70.5181354078533,"notional":2800,"recordedAt":1797837244024}
